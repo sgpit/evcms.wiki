@@ -19,3 +19,7 @@ VITE_API_URL=http://localhost:3000/api
 * Πλήρης επανεκκίνηση (Συντήρηση π.χ. αλλαγές) `     docker compose down -v
  
                                                 docker compose up -d --build `
+
+<img width="1313" height="1034" alt="Screenshot 2026-08-31 223709" src="https://github.com/user-attachments/assets/1f7ff289-1ffd-4642-a71a-c1a33c56aebd" />
+
+
